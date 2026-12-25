@@ -1,1 +1,505 @@
-t
+
+
+<!DOCTYPE html>
+
+<html lang="ru">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Архив №004</title>
+
+<style>
+
+* { box-sizing: border-box; }
+
+body {
+
+  margin: 0;
+
+  min-height: 100vh;
+
+  background: #080808;
+
+  color: #eee;
+
+  font-family: "Courier New", monospace;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  padding: 20px;
+
+}
+
+.background {
+
+  position: fixed;
+
+  inset: 0;
+
+  background: radial-gradient(circle, #222, #050505 75%);
+
+  z-index: -1;
+
+}
+
+.panel {
+
+  width: 100%;
+
+  max-width: 520px;
+
+  padding: 30px 25px;
+
+  background: rgba(8,8,8,.85);
+
+  border: 1px solid #777;
+
+  box-shadow: 0 0 35px #000;
+
+  text-align: center;
+
+}
+
+.header {
+
+  color: #999;
+
+  font-size: 12px;
+
+  letter-spacing: 4px;
+
+  border-bottom: 1px solid #444;
+
+  padding-bottom: 14px;
+
+  margin-bottom: 25px;
+
+}
+
+h1 {
+
+  font-size: 24px;
+
+  font-weight: normal;
+
+  letter-spacing: 3px;
+
+}
+
+.cicada {
+
+  display: block;
+
+  width: 100%;
+
+  max-width: 340px;
+
+  margin: 20px auto 25px;
+
+}
+
+.riddle-text {
+
+  font-size: 15px;
+
+  line-height: 1.8;
+
+  color: #ddd;
+
+  margin-bottom: 25px;
+
+}
+
+.sequence {
+
+  font-size: 23px;
+
+  letter-spacing: 5px;
+
+  line-height: 2;
+
+  color: #eee;
+
+  margin: 25px 0;
+
+}
+
+.input-group {
+
+  display: flex;
+
+  gap: 8px;
+
+}
+
+input {
+
+  min-width: 0;
+
+  flex: 1;
+
+  padding: 13px;
+
+  background: #111;
+
+  border: 1px solid #666;
+
+  color: white;
+
+  font-family: inherit;
+
+  font-size: 14px;
+
+}
+
+button {
+
+  padding: 12px 16px;
+
+  background: #eee;
+
+  color: #111;
+
+  border: none;
+
+  font-family: inherit;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+}
+
+.status {
+
+  min-height: 42px;
+
+  margin-top: 18px;
+
+  font-size: 13px;
+
+  line-height: 1.6;
+
+}
+
+.hint-btn {
+
+  background: transparent;
+
+  border: 1px solid #555;
+
+  color: #aaa;
+
+  font-size: 12px;
+
+  margin-top: 8px;
+
+}
+
+.hint-box {
+
+  display: none;
+
+  margin-top: 15px;
+
+  padding-left: 12px;
+
+  border-left: 2px solid #888;
+
+  color: #aaa;
+
+  font-size: 13px;
+
+  text-align: left;
+
+}
+
+.next-link {
+
+  display: none;
+
+  margin-top: 22px;
+
+  padding: 14px;
+
+  border: 1px solid #aaa;
+
+  color: white;
+
+  text-decoration: none;
+
+  letter-spacing: 2px;
+
+  font-size: 13px;
+
+}
+
+.next-link:hover {
+
+  background: white;
+
+  color: black;
+
+}
+
+.footer {
+
+  margin-top: 30px;
+
+  color: #555;
+
+  font-size: 10px;
+
+  letter-spacing: 2px;
+
+}
+
+@media(max-width:420px) {
+
+  .panel { padding: 24px 18px; }
+
+  .input-group { flex-direction: column; }
+
+  button { padding: 14px; }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<main class="panel">
+
+<div class="header">
+
+SULTADA3301 / ARCHIVE №004
+
+</div>
+
+<h1>3301</h1>
+
+<!-- CICADA -->
+
+<svg class="cicada" viewBox="0 0 400 400"
+
+xmlns="http://www.w3.org/2000/svg" fill="none">
+
+<g stroke="#c5c5c5" stroke-width="1.5"
+
+stroke-linecap="round" stroke-linejoin="round">
+
+<path d="M190 155 C145 95 70 38 18 62
+
+C22 145 75 225 187 240 Z"/>
+
+<path d="M187 160 L30 72 M183 175 L48 105
+
+M180 190 L65 135 M178 205 L88 165
+
+M175 220 L112 190"/>
+
+<path d="M30 72 L120 85 L183 155
+
+M48 105 L130 115 L180 180
+
+M65 135 L140 145 L177 205"/>
+
+<path d="M210 155 C255 95 330 38 382 62
+
+C378 145 325 225 213 240 Z"/>
+
+<path d="M213 160 L370 72 M217 175 L352 105
+
+M220 190 L335 135 M222 205 L312 165
+
+M225 220 L288 190"/>
+
+<path d="M370 72 L280 85 L217 155
+
+M352 105 L270 115 L220 180
+
+M335 135 L260 145 L223 205"/>
+
+<ellipse cx="200" cy="175" rx="23" ry="30"/>
+
+<path d="M180 195 L177 265 L200 315
+
+L223 265 L220 195"/>
+
+<path d="M180 215 L220 215 M178 235 L222 235
+
+M177 255 L223 255 M183 275 L217 275"/>
+
+<circle cx="200" cy="137" r="25"/>
+
+<circle cx="190" cy="135" r="7"/>
+
+<circle cx="210" cy="135" r="7"/>
+
+<path d="M188 116 Q160 77 137 83
+
+M212 116 Q240 77 263 83"/>
+
+<path d="M180 195 L145 220 L115 248 L100 245
+
+M220 195 L255 220 L285 248 L300 245
+
+M180 225 L145 270 L130 300
+
+M220 225 L255 270 L270 300
+
+M185 260 L165 315 L150 335
+
+M215 260 L235 315 L250 335"/>
+
+</g>
+
+</svg>
+
+<p class="riddle-text">
+
+Некоторые закономерности очевидны.<br>
+
+Другие существуют лишь в твоём сознании.
+
+<br><br>
+
+Продолжи последовательность:
+
+</p>
+
+<div class="sequence">
+
+2<br>
+
+12<br>
+
+1112<br>
+
+?
+
+</div>
+
+<div class="input-group">
+
+<input id="ans" type="text"
+
+placeholder="Твой ответ..." autocomplete="off">
+
+<button id="btn">ОТВЕТИТЬ</button>
+
+</div>
+
+<div class="status" id="status"></div>
+
+<button class="hint-btn" id="hintBtn">
+
+ОТКРЫТЬ ПОДСКАЗКУ
+
+</button>
+
+<div class="hint-box" id="hint">
+
+Не обязательно знать всё.
+
+</div>
+
+<a class="next-link" id="nextLink" href="5.html">
+
+ПЕРЕЙТИ К ЗАГАДКЕ №005 →
+
+</a>
+
+<div class="footer">
+
+THE ANSWER IS UNKNOWN
+
+</div>
+
+</main>
+
+<script>
+
+const input = document.getElementById("ans");
+
+const status = document.getElementById("status");
+
+const nextLink = document.getElementById("nextLink");
+
+const hint = document.getElementById("hint");
+
+function check() {
+
+  const val = input.value
+
+    .trim()
+
+    .toLowerCase()
+
+    .replace(/ё/g, "е");
+
+  nextLink.style.display = "none";
+
+  if (!val) {
+
+    status.textContent = "Ответ не может быть пустым.";
+
+    status.style.color = "#aaa";
+
+    return;
+
+  }
+
+  if (val === "не знаю" || val === "незнаю") {
+
+    status.textContent = "ACCEPTED. YOU UNDERSTAND.";
+
+    status.style.color = "#eee";
+
+    nextLink.style.display = "block";
+
+  } else {
+
+    status.textContent = "Неверно. Или ты слишком уверен?";
+
+    status.style.color = "#f87171";
+
+  }
+
+}
+
+document.getElementById("btn")
+
+.addEventListener("click", check);
+
+input.addEventListener("keydown", e => {
+
+  if (e.key === "Enter") check();
+
+});
+
+document.getElementById("hintBtn")
+
+.addEventListener("click", () => {
+
+  hint.style.display = "block";
+
+});
+
+</script>
+
+</body>
+
+</html>
